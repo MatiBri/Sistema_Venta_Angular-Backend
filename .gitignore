@@ -1,0 +1,29 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+.vscode/
+*.db
+appsettings*.json
+secrets.json
+*.pdb
+*.dll
+*.exe
+*.log
+
+# NuGet
+*.nupkg
+packages/
+
+# Rider
+.idea/
+
+# Publish
+publish/
+
+# OS
+.DS_Store
+Thumbs.db
